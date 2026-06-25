@@ -1,0 +1,1819 @@
+{
+  "brand": "olipop",
+  "fetchedAt": "2026-06-18T08:00:00.000Z",
+  "monthsBack": 12,
+  "channel": "email",
+  "hasPerformance": true,
+  "campaignCount": 66,
+  "_note": "SYNTHETIC DEMO DATA. Real Olipop public catalog + a representative voice profile, but these campaign performance numbers are invented for a tutorial and are NOT Olipop's real figures.",
+  "campaigns": [
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000066",
+      "name": "[06-16-2026] Summer flavor",
+      "subject": "Citrus Rush is having a moment",
+      "previewText": "The summer crowd-pleaser, back in stock.",
+      "sentAt": "2026-06-16T09:32:00-07:00",
+      "sentDate": "2026-06-16",
+      "sentMonth": "2026-06",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 192974,
+        "openRate": 0.5766,
+        "clickRate": 0.0283,
+        "opens": 111265,
+        "clicks": 5453,
+        "revenue": 30613.94,
+        "revenuePerRecipient": 0.1586,
+        "unsubscribes": 247,
+        "spamComplaints": 50
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000065",
+      "name": "[06-10-2026] Father's Day",
+      "subject": "For the dad who has every gadget",
+      "previewText": "Classic Soda Variety Pack, 15% off.",
+      "sentAt": "2026-06-10T09:32:00-07:00",
+      "sentDate": "2026-06-10",
+      "sentMonth": "2026-06",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 193541,
+        "openRate": 0.4548,
+        "clickRate": 0.0268,
+        "opens": 88020,
+        "clicks": 5180,
+        "revenue": 28375.59,
+        "revenuePerRecipient": 0.1466,
+        "unsubscribes": 331,
+        "spamComplaints": 53
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000064",
+      "name": "[06-03-2026] Official summer drink",
+      "subject": "The official drink of summer",
+      "previewText": "Settle the debate: which flavor wins?",
+      "sentAt": "2026-06-03T09:32:00-07:00",
+      "sentDate": "2026-06-03",
+      "sentMonth": "2026-06",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 106702,
+        "openRate": 0.4515,
+        "clickRate": 0.0109,
+        "opens": 48171,
+        "clicks": 1165,
+        "revenue": 2968.21,
+        "revenuePerRecipient": 0.0278,
+        "unsubscribes": 147,
+        "spamComplaints": 21
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000063",
+      "name": "[05-27-2026] Post-holiday fam",
+      "subject": "How the fam did the long weekend",
+      "previewText": "Your coolers were goals.",
+      "sentAt": "2026-05-27T09:32:00-07:00",
+      "sentDate": "2026-05-27",
+      "sentMonth": "2026-05",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 79319,
+        "openRate": 0.546,
+        "clickRate": 0.012,
+        "opens": 43310,
+        "clicks": 951,
+        "revenue": 2301.89,
+        "revenuePerRecipient": 0.029,
+        "unsubscribes": 114,
+        "spamComplaints": 19
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000062",
+      "name": "[05-22-2026] Memorial Day cutoff",
+      "subject": "Order by Friday for the long weekend",
+      "previewText": "20% off + guaranteed delivery before Monday.",
+      "sentAt": "2026-05-22T09:32:00-07:00",
+      "sentDate": "2026-05-22",
+      "sentMonth": "2026-05",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 187377,
+        "openRate": 0.5001,
+        "clickRate": 0.0416,
+        "opens": 93703,
+        "clicks": 7786,
+        "revenue": 59557.96,
+        "revenuePerRecipient": 0.3179,
+        "unsubscribes": 377,
+        "spamComplaints": 110
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000061",
+      "name": "[05-20-2026] Memorial Day tease",
+      "subject": "The Memorial Day sale starts soon",
+      "previewText": "VIPs, watch your inbox Thursday.",
+      "sentAt": "2026-05-20T09:32:00-07:00",
+      "sentDate": "2026-05-20",
+      "sentMonth": "2026-05",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 188556,
+        "openRate": 0.463,
+        "clickRate": 0.0183,
+        "opens": 87297,
+        "clicks": 3457,
+        "revenue": 18633.15,
+        "revenuePerRecipient": 0.0988,
+        "unsubscribes": 319,
+        "spamComplaints": 75
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000060",
+      "name": "[05-13-2026] Summer lineup",
+      "subject": "Summer's drink is ready",
+      "previewText": "Watermelon Lime, Tropical Punch, Citrus Rush.",
+      "sentAt": "2026-05-13T09:32:00-07:00",
+      "sentDate": "2026-05-13",
+      "sentMonth": "2026-05",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 78963,
+        "openRate": 0.5639,
+        "clickRate": 0.0098,
+        "opens": 44527,
+        "clicks": 777,
+        "revenue": 1270.99,
+        "revenuePerRecipient": 0.0161,
+        "unsubscribes": 117,
+        "spamComplaints": 9
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000059",
+      "name": "[05-06-2026] Mother's Day",
+      "subject": "The gift mom didn't know she wanted",
+      "previewText": "Variety Pack + Gift Card, 15% off.",
+      "sentAt": "2026-05-06T09:32:00-07:00",
+      "sentDate": "2026-05-06",
+      "sentMonth": "2026-05",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 187606,
+        "openRate": 0.4515,
+        "clickRate": 0.0236,
+        "opens": 84713,
+        "clicks": 4427,
+        "revenue": 21496.61,
+        "revenuePerRecipient": 0.1146,
+        "unsubscribes": 432,
+        "spamComplaints": 75
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000058",
+      "name": "[04-29-2026] Month-end variety",
+      "subject": "Mix your perfect pack",
+      "previewText": "Build-your-own variety, 15% off.",
+      "sentAt": "2026-04-29T09:32:00-07:00",
+      "sentDate": "2026-04-29",
+      "sentMonth": "2026-04",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 184938,
+        "openRate": 0.4442,
+        "clickRate": 0.0186,
+        "opens": 82152,
+        "clicks": 3433,
+        "revenue": 18153.18,
+        "revenuePerRecipient": 0.0982,
+        "unsubscribes": 436,
+        "spamComplaints": 46
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000057",
+      "name": "[04-22-2026] Peaches & Cream",
+      "subject": "Peaches & Cream, just in time",
+      "previewText": "The taste of warm afternoons is back.",
+      "sentAt": "2026-04-22T09:32:00-07:00",
+      "sentDate": "2026-04-22",
+      "sentMonth": "2026-04",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 184474,
+        "openRate": 0.5548,
+        "clickRate": 0.022,
+        "opens": 102345,
+        "clicks": 4059,
+        "revenue": 20560.4,
+        "revenuePerRecipient": 0.1115,
+        "unsubscribes": 328,
+        "spamComplaints": 61
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000056",
+      "name": "[04-17-2026] Earth Day",
+      "subject": "A little better, can by can",
+      "previewText": "How we think about our footprint.",
+      "sentAt": "2026-04-17T09:32:00-07:00",
+      "sentDate": "2026-04-17",
+      "sentMonth": "2026-04",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 101452,
+        "openRate": 0.2127,
+        "clickRate": 0.0043,
+        "opens": 21582,
+        "clicks": 433,
+        "revenue": 729.59,
+        "revenuePerRecipient": 0.0072,
+        "unsubscribes": 291,
+        "spamComplaints": 49
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000055",
+      "name": "[04-09-2026] Spring sale",
+      "subject": "Spring flavors, 15% off",
+      "previewText": "Fruity Fun Variety Pack leads the way.",
+      "sentAt": "2026-04-09T09:32:00-07:00",
+      "sentDate": "2026-04-09",
+      "sentMonth": "2026-04",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 184511,
+        "openRate": 0.4848,
+        "clickRate": 0.0246,
+        "opens": 89451,
+        "clicks": 4546,
+        "revenue": 19477.55,
+        "revenuePerRecipient": 0.1056,
+        "unsubscribes": 349,
+        "spamComplaints": 59
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000054",
+      "name": "[04-02-2026] Easter brunch",
+      "subject": "Brunch, but make it fizzy",
+      "previewText": "Orange Cream + Cream Soda steal the table.",
+      "sentAt": "2026-04-02T09:32:00-07:00",
+      "sentDate": "2026-04-02",
+      "sentMonth": "2026-04",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 77975,
+        "openRate": 0.629,
+        "clickRate": 0.016,
+        "opens": 49049,
+        "clicks": 1251,
+        "revenue": 2076.63,
+        "revenuePerRecipient": 0.0266,
+        "unsubscribes": 104,
+        "spamComplaints": 13
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000053",
+      "name": "[03-30-2026] Subscriber drop",
+      "subject": "Refill before spring break",
+      "previewText": "Subscriber-only restock, save 15%.",
+      "sentAt": "2026-03-30T09:32:00-07:00",
+      "sentDate": "2026-03-30",
+      "sentMonth": "2026-03",
+      "audiences": {
+        "included": [
+          "Subscription Members"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 19904,
+        "openRate": 0.4977,
+        "clickRate": 0.0219,
+        "opens": 9905,
+        "clicks": 436,
+        "revenue": 2114.78,
+        "revenuePerRecipient": 0.1062,
+        "unsubscribes": 50,
+        "spamComplaints": 7
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000052",
+      "name": "[03-26-2026] The fam UGC",
+      "subject": "How the fam does spring",
+      "previewText": "Tag us \u2014 you might be next.",
+      "sentAt": "2026-03-26T09:32:00-07:00",
+      "sentDate": "2026-03-26",
+      "sentMonth": "2026-03",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 75861,
+        "openRate": 0.553,
+        "clickRate": 0.0138,
+        "opens": 41952,
+        "clicks": 1045,
+        "revenue": 2303.58,
+        "revenuePerRecipient": 0.0304,
+        "unsubscribes": 97,
+        "spamComplaints": 15
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000051",
+      "name": "[03-19-2026] Tropical Punch",
+      "subject": "Tropical Punch returns",
+      "previewText": "Your passport to summer, early.",
+      "sentAt": "2026-03-19T09:32:00-07:00",
+      "sentDate": "2026-03-19",
+      "sentMonth": "2026-03",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 182602,
+        "openRate": 0.5536,
+        "clickRate": 0.0333,
+        "opens": 101092,
+        "clicks": 6075,
+        "revenue": 31936.57,
+        "revenuePerRecipient": 0.1749,
+        "unsubscribes": 252,
+        "spamComplaints": 72
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000050",
+      "name": "[03-13-2026] St. Patrick's",
+      "subject": "Go green (the tasty way)",
+      "previewText": "Lemon Lime mocktails + 15% off the lineup.",
+      "sentAt": "2026-03-13T09:32:00-07:00",
+      "sentDate": "2026-03-13",
+      "sentMonth": "2026-03",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 180421,
+        "openRate": 0.4328,
+        "clickRate": 0.0264,
+        "opens": 78091,
+        "clicks": 4758,
+        "revenue": 27352.36,
+        "revenuePerRecipient": 0.1516,
+        "unsubscribes": 391,
+        "spamComplaints": 58
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000049",
+      "name": "[03-05-2026] Spring refresh",
+      "subject": "Spring is basically here",
+      "previewText": "Crisp Apple + Watermelon Lime = patio season.",
+      "sentAt": "2026-03-05T09:32:00-07:00",
+      "sentDate": "2026-03-05",
+      "sentMonth": "2026-03",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 75811,
+        "openRate": 0.638,
+        "clickRate": 0.014,
+        "opens": 48367,
+        "clicks": 1063,
+        "revenue": 1929.74,
+        "revenuePerRecipient": 0.0255,
+        "unsubscribes": 74,
+        "spamComplaints": 8
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000048",
+      "name": "[02-27-2026] Month-end nudge",
+      "subject": "Don't miss February's flavors",
+      "previewText": "Last days to grab the bundle.",
+      "sentAt": "2026-02-27T09:32:00-07:00",
+      "sentDate": "2026-02-27",
+      "sentMonth": "2026-02",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 98170,
+        "openRate": 0.2811,
+        "clickRate": 0.0037,
+        "opens": 27593,
+        "clicks": 367,
+        "revenue": 509.88,
+        "revenuePerRecipient": 0.0052,
+        "unsubscribes": 277,
+        "spamComplaints": 55
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000047",
+      "name": "[02-24-2026] Orange Cream",
+      "subject": "Orange Cream is back",
+      "previewText": "That creamsicle feeling, bottled.",
+      "sentAt": "2026-02-24T09:32:00-07:00",
+      "sentDate": "2026-02-24",
+      "sentMonth": "2026-02",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 178346,
+        "openRate": 0.5881,
+        "clickRate": 0.0223,
+        "opens": 104893,
+        "clicks": 3977,
+        "revenue": 23574.27,
+        "revenuePerRecipient": 0.1322,
+        "unsubscribes": 380,
+        "spamComplaints": 64
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000046",
+      "name": "[02-17-2026] UGC roundup",
+      "subject": "The fam can't stop sharing",
+      "previewText": "Real sips, real people.",
+      "sentAt": "2026-02-17T09:32:00-07:00",
+      "sentDate": "2026-02-17",
+      "sentMonth": "2026-02",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 98199,
+        "openRate": 0.4288,
+        "clickRate": 0.0091,
+        "opens": 42104,
+        "clicks": 891,
+        "revenue": 1464.03,
+        "revenuePerRecipient": 0.0149,
+        "unsubscribes": 146,
+        "spamComplaints": 29
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000045",
+      "name": "[02-10-2026] Valentine's",
+      "subject": "Sip, sip, love",
+      "previewText": "Cherry Vanilla bundle, 15% off for the week.",
+      "sentAt": "2026-02-10T09:32:00-07:00",
+      "sentDate": "2026-02-10",
+      "sentMonth": "2026-02",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 178306,
+        "openRate": 0.4861,
+        "clickRate": 0.0268,
+        "opens": 86669,
+        "clicks": 4776,
+        "revenue": 19232.93,
+        "revenuePerRecipient": 0.1079,
+        "unsubscribes": 272,
+        "spamComplaints": 77
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000044",
+      "name": "[02-03-2026] Date night",
+      "subject": "Date-night mocktails, handled",
+      "previewText": "Cherry Vanilla + Strawberry Vanilla set the mood.",
+      "sentAt": "2026-02-03T09:32:00-07:00",
+      "sentDate": "2026-02-03",
+      "sentMonth": "2026-02",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 74603,
+        "openRate": 0.6402,
+        "clickRate": 0.0152,
+        "opens": 47757,
+        "clicks": 1133,
+        "revenue": 1600.74,
+        "revenuePerRecipient": 0.0215,
+        "unsubscribes": 78,
+        "spamComplaints": 21
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000043",
+      "name": "[01-29-2026] Subscribe push",
+      "subject": "Set it and sip it",
+      "previewText": "Subscribe & save 15%, skip anytime.",
+      "sentAt": "2026-01-29T09:32:00-07:00",
+      "sentDate": "2026-01-29",
+      "sentMonth": "2026-01",
+      "audiences": {
+        "included": [
+          "Subscription Members"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 19181,
+        "openRate": 0.4952,
+        "clickRate": 0.0243,
+        "opens": 9498,
+        "clicks": 466,
+        "revenue": 1603.44,
+        "revenuePerRecipient": 0.0836,
+        "unsubscribes": 47,
+        "spamComplaints": 9
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000042",
+      "name": "[01-22-2026] Banana Cream",
+      "subject": "Introducing Banana Cream",
+      "previewText": "Creamy, nostalgic, brand new.",
+      "sentAt": "2026-01-22T09:32:00-07:00",
+      "sentDate": "2026-01-22",
+      "sentMonth": "2026-01",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 172656,
+        "openRate": 0.5424,
+        "clickRate": 0.0253,
+        "opens": 93641,
+        "clicks": 4372,
+        "revenue": 20896.31,
+        "revenuePerRecipient": 0.121,
+        "unsubscribes": 317,
+        "spamComplaints": 44
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000041",
+      "name": "[01-15-2026] Dry January",
+      "subject": "Dry January, fully covered",
+      "previewText": "Ginger Lemon + Lemon Lime mocktails for the month.",
+      "sentAt": "2026-01-15T09:32:00-07:00",
+      "sentDate": "2026-01-15",
+      "sentMonth": "2026-01",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 73212,
+        "openRate": 0.5644,
+        "clickRate": 0.0157,
+        "opens": 41323,
+        "clicks": 1149,
+        "revenue": 1913.06,
+        "revenuePerRecipient": 0.0261,
+        "unsubscribes": 112,
+        "spamComplaints": 20
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000040",
+      "name": "[01-08-2026] New Year sale",
+      "subject": "New year, 20% off your favorites",
+      "previewText": "Our biggest sale since Black Friday.",
+      "sentAt": "2026-01-08T09:32:00-07:00",
+      "sentDate": "2026-01-08",
+      "sentMonth": "2026-01",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 174902,
+        "openRate": 0.5134,
+        "clickRate": 0.0234,
+        "opens": 89800,
+        "clicks": 4090,
+        "revenue": 19619.33,
+        "revenuePerRecipient": 0.1122,
+        "unsubscribes": 258,
+        "spamComplaints": 56
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000039",
+      "name": "[01-02-2026] Fresh start",
+      "subject": "Swap the soda, keep the joy",
+      "previewText": "A fresh-start sip with none of the guilt.",
+      "sentAt": "2026-01-02T09:32:00-07:00",
+      "sentDate": "2026-01-02",
+      "sentMonth": "2026-01",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 95719,
+        "openRate": 0.4985,
+        "clickRate": 0.0093,
+        "opens": 47713,
+        "clicks": 887,
+        "revenue": 1248.03,
+        "revenuePerRecipient": 0.013,
+        "unsubscribes": 100,
+        "spamComplaints": 22
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000038",
+      "name": "[12-31-2025] NYE toast",
+      "subject": "Toast the new year, fizz included",
+      "previewText": "Variety Pack 15% off to ring it in.",
+      "sentAt": "2025-12-31T09:32:00-07:00",
+      "sentDate": "2025-12-31",
+      "sentMonth": "2025-12",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 171096,
+        "openRate": 0.4881,
+        "clickRate": 0.0266,
+        "opens": 83510,
+        "clicks": 4543,
+        "revenue": 19495.6,
+        "revenuePerRecipient": 0.1139,
+        "unsubscribes": 411,
+        "spamComplaints": 70
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000037",
+      "name": "[12-26-2025] New year tease",
+      "subject": "Same great taste, new year",
+      "previewText": "A little something to look forward to.",
+      "sentAt": "2025-12-26T09:32:00-07:00",
+      "sentDate": "2025-12-26",
+      "sentMonth": "2025-12",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 70922,
+        "openRate": 0.595,
+        "clickRate": 0.0192,
+        "opens": 42198,
+        "clicks": 1361,
+        "revenue": 3307.79,
+        "revenuePerRecipient": 0.0466,
+        "unsubscribes": 69,
+        "spamComplaints": 11
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000036",
+      "name": "[12-18-2025] Shirley Temple",
+      "subject": "Shirley Temple is here for the holidays",
+      "previewText": "Plus the cutest glass you'll gift all season.",
+      "sentAt": "2025-12-18T09:32:00-07:00",
+      "sentDate": "2025-12-18",
+      "sentMonth": "2025-12",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 170533,
+        "openRate": 0.5239,
+        "clickRate": 0.0267,
+        "opens": 89337,
+        "clicks": 4562,
+        "revenue": 26204.72,
+        "revenuePerRecipient": 0.1537,
+        "unsubscribes": 259,
+        "spamComplaints": 60
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000035",
+      "name": "[12-11-2025] Shipping cutoff",
+      "subject": "Order by Friday for Christmas",
+      "previewText": "Guaranteed delivery before the 25th.",
+      "sentAt": "2025-12-11T09:32:00-07:00",
+      "sentDate": "2025-12-11",
+      "sentMonth": "2025-12",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 170217,
+        "openRate": 0.4619,
+        "clickRate": 0.021,
+        "opens": 78630,
+        "clicks": 3580,
+        "revenue": 18460.29,
+        "revenuePerRecipient": 0.1085,
+        "unsubscribes": 429,
+        "spamComplaints": 44
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000034",
+      "name": "[12-04-2025] Gift guide",
+      "subject": "The gift that fizzes",
+      "previewText": "Gift Cards, Variety Packs, and merch they'll love.",
+      "sentAt": "2025-12-04T09:32:00-07:00",
+      "sentDate": "2025-12-04",
+      "sentMonth": "2025-12",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 169157,
+        "openRate": 0.4595,
+        "clickRate": 0.0241,
+        "opens": 77728,
+        "clicks": 4077,
+        "revenue": 16160.97,
+        "revenuePerRecipient": 0.0955,
+        "unsubscribes": 418,
+        "spamComplaints": 46
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000033",
+      "name": "[11-30-2025] Cyber Monday",
+      "subject": "Cyber Monday: last chance at 25% off",
+      "previewText": "Ends tonight. Stock the year.",
+      "sentAt": "2025-11-30T09:32:00-07:00",
+      "sentDate": "2025-11-30",
+      "sentMonth": "2025-11",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 165081,
+        "openRate": 0.4867,
+        "clickRate": 0.0375,
+        "opens": 80351,
+        "clicks": 6198,
+        "revenue": 58737.12,
+        "revenuePerRecipient": 0.3558,
+        "unsubscribes": 487,
+        "spamComplaints": 53
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000032",
+      "name": "[11-29-2025] BF continues",
+      "subject": "Still 25% off \u2014 don't sleep on it",
+      "previewText": "Black Friday pricing through the weekend.",
+      "sentAt": "2025-11-29T09:32:00-07:00",
+      "sentDate": "2025-11-29",
+      "sentMonth": "2025-11",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 166759,
+        "openRate": 0.4155,
+        "clickRate": 0.0196,
+        "opens": 69285,
+        "clicks": 3262,
+        "revenue": 20022.69,
+        "revenuePerRecipient": 0.1201,
+        "unsubscribes": 342,
+        "spamComplaints": 71
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000031",
+      "name": "[11-28-2025] Black Friday",
+      "subject": "Our biggest sale of the year is LIVE",
+      "previewText": "25% off sitewide. The fam waited all year for this.",
+      "sentAt": "2025-11-28T09:32:00-07:00",
+      "sentDate": "2025-11-28",
+      "sentMonth": "2025-11",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 165609,
+        "openRate": 0.5027,
+        "clickRate": 0.0368,
+        "opens": 83256,
+        "clicks": 6099,
+        "revenue": 58071.49,
+        "revenuePerRecipient": 0.3507,
+        "unsubscribes": 496,
+        "spamComplaints": 77
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000030",
+      "name": "[11-24-2025] Thanksgiving table",
+      "subject": "A soda for the whole table",
+      "previewText": "Ginger Ale + Vintage Cola, holiday-table ready.",
+      "sentAt": "2025-11-24T09:32:00-07:00",
+      "sentDate": "2025-11-24",
+      "sentMonth": "2025-11",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 165358,
+        "openRate": 0.4486,
+        "clickRate": 0.0186,
+        "opens": 74174,
+        "clicks": 3070,
+        "revenue": 13080.81,
+        "revenuePerRecipient": 0.0791,
+        "unsubscribes": 307,
+        "spamComplaints": 82
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000029",
+      "name": "[11-13-2025] VIP early access",
+      "subject": "You're in: early Black Friday",
+      "previewText": "VIPs shop the sale 48 hours early.",
+      "sentAt": "2025-11-13T09:32:00-07:00",
+      "sentDate": "2025-11-13",
+      "sentMonth": "2025-11",
+      "audiences": {
+        "included": [
+          "VIP \u2014 Repeat Buyers"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 23286,
+        "openRate": 0.4851,
+        "clickRate": 0.0364,
+        "opens": 11295,
+        "clicks": 847,
+        "revenue": 5332.63,
+        "revenuePerRecipient": 0.229,
+        "unsubscribes": 58,
+        "spamComplaints": 11
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000028",
+      "name": "[11-06-2025] Early access signup",
+      "subject": "Want our best deal first?",
+      "previewText": "Sign up for Black Friday early access.",
+      "sentAt": "2025-11-06T09:32:00-07:00",
+      "sentDate": "2025-11-06",
+      "sentMonth": "2025-11",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 91341,
+        "openRate": 0.4306,
+        "clickRate": 0.0072,
+        "opens": 39334,
+        "clicks": 654,
+        "revenue": 1161.96,
+        "revenuePerRecipient": 0.0127,
+        "unsubscribes": 105,
+        "spamComplaints": 25
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000027",
+      "name": "[10-31-2025] Happy Halloween",
+      "subject": "Treat yourself (we mean it)",
+      "previewText": "Happy Halloween from the fam.",
+      "sentAt": "2025-10-31T09:32:00-07:00",
+      "sentDate": "2025-10-31",
+      "sentMonth": "2025-10",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 68728,
+        "openRate": 0.5518,
+        "clickRate": 0.0135,
+        "opens": 37925,
+        "clicks": 925,
+        "revenue": 1742.82,
+        "revenuePerRecipient": 0.0254,
+        "unsubscribes": 69,
+        "spamComplaints": 9
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000026",
+      "name": "[10-28-2025] BFCM teaser",
+      "subject": "Something big is coming Friday",
+      "previewText": "VIPs get first dibs. Want in?",
+      "sentAt": "2025-10-28T09:32:00-07:00",
+      "sentDate": "2025-10-28",
+      "sentMonth": "2025-10",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 161671,
+        "openRate": 0.4097,
+        "clickRate": 0.0212,
+        "opens": 66235,
+        "clicks": 3423,
+        "revenue": 16163.56,
+        "revenuePerRecipient": 0.1,
+        "unsubscribes": 368,
+        "spamComplaints": 65
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000025",
+      "name": "[10-23-2025] Berry merch drop",
+      "subject": "The Berry Bucket Hat is back",
+      "previewText": "Limited merch \u2014 when it's gone, it's gone.",
+      "sentAt": "2025-10-23T09:32:00-07:00",
+      "sentDate": "2025-10-23",
+      "sentMonth": "2025-10",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 161730,
+        "openRate": 0.5132,
+        "clickRate": 0.0332,
+        "opens": 83005,
+        "clicks": 5374,
+        "revenue": 30898.97,
+        "revenuePerRecipient": 0.1911,
+        "unsubscribes": 321,
+        "spamComplaints": 58
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000024",
+      "name": "[10-16-2025] Witches brew",
+      "subject": "The 'witches brew' mocktail",
+      "previewText": "Classic Grape, a little fizz, a lot of fun.",
+      "sentAt": "2025-10-16T09:32:00-07:00",
+      "sentDate": "2025-10-16",
+      "sentMonth": "2025-10",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 68361,
+        "openRate": 0.5675,
+        "clickRate": 0.0183,
+        "opens": 38793,
+        "clicks": 1250,
+        "revenue": 2828.98,
+        "revenuePerRecipient": 0.0414,
+        "unsubscribes": 68,
+        "spamComplaints": 16
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000023",
+      "name": "[10-09-2025] Halloween party",
+      "subject": "Throw the party they'll remember",
+      "previewText": "Stock up for the spooky season \u2014 15% off.",
+      "sentAt": "2025-10-09T09:32:00-07:00",
+      "sentDate": "2025-10-09",
+      "sentMonth": "2025-10",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 161499,
+        "openRate": 0.4225,
+        "clickRate": 0.0201,
+        "opens": 68228,
+        "clicks": 3239,
+        "revenue": 15700.18,
+        "revenuePerRecipient": 0.0972,
+        "unsubscribes": 269,
+        "spamComplaints": 36
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000022",
+      "name": "[10-02-2025] Spooky sips",
+      "subject": "Spooky season starts here",
+      "previewText": "Classic Grape + Cherry Cola = Halloween in a can.",
+      "sentAt": "2025-10-02T09:32:00-07:00",
+      "sentDate": "2025-10-02",
+      "sentMonth": "2025-10",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 68464,
+        "openRate": 0.5641,
+        "clickRate": 0.0126,
+        "opens": 38623,
+        "clicks": 862,
+        "revenue": 2332.02,
+        "revenuePerRecipient": 0.0341,
+        "unsubscribes": 79,
+        "spamComplaints": 14
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000021",
+      "name": "[09-29-2025] Subscriber restock",
+      "subject": "Your flavors, refilled",
+      "previewText": "Subscriber-only: add a pack, save 15%.",
+      "sentAt": "2025-09-29T09:32:00-07:00",
+      "sentDate": "2025-09-29",
+      "sentMonth": "2025-09",
+      "audiences": {
+        "included": [
+          "Subscription Members"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 17447,
+        "openRate": 0.495,
+        "clickRate": 0.0221,
+        "opens": 8636,
+        "clicks": 385,
+        "revenue": 2200.35,
+        "revenuePerRecipient": 0.1261,
+        "unsubscribes": 29,
+        "spamComplaints": 6
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000020",
+      "name": "[09-25-2025] Founder note",
+      "subject": "Why we built a soda you can love",
+      "previewText": "A short note from our founder.",
+      "sentAt": "2025-09-25T09:32:00-07:00",
+      "sentDate": "2025-09-25",
+      "sentMonth": "2025-09",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 87866,
+        "openRate": 0.3903,
+        "clickRate": 0.0083,
+        "opens": 34292,
+        "clicks": 731,
+        "revenue": 1080.59,
+        "revenuePerRecipient": 0.0123,
+        "unsubscribes": 124,
+        "spamComplaints": 11
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000019",
+      "name": "[09-18-2025] Doctor Goodwin",
+      "subject": "Meet Doctor Goodwin",
+      "previewText": "Our take on the classic pepper soda. Bold, spiced, yours.",
+      "sentAt": "2025-09-18T09:32:00-07:00",
+      "sentDate": "2025-09-18",
+      "sentMonth": "2025-09",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 157509,
+        "openRate": 0.5929,
+        "clickRate": 0.0325,
+        "opens": 93389,
+        "clicks": 5126,
+        "revenue": 31262.04,
+        "revenuePerRecipient": 0.1985,
+        "unsubscribes": 198,
+        "spamComplaints": 59
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000018",
+      "name": "[09-10-2025] Fall flavors",
+      "subject": "Cozy season is calling",
+      "previewText": "Cream Soda, Root Beer, Vintage Cola \u2014 sweater-weather sips.",
+      "sentAt": "2025-09-10T09:32:00-07:00",
+      "sentDate": "2025-09-10",
+      "sentMonth": "2025-09",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 66289,
+        "openRate": 0.6315,
+        "clickRate": 0.0148,
+        "opens": 41862,
+        "clicks": 980,
+        "revenue": 2313.53,
+        "revenuePerRecipient": 0.0349,
+        "unsubscribes": 53,
+        "spamComplaints": 11
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000017",
+      "name": "[09-01-2025] Labor Day sale",
+      "subject": "Labor Day: last sip of summer",
+      "previewText": "15% off the whole lineup through Monday.",
+      "sentAt": "2025-09-01T09:32:00-07:00",
+      "sentDate": "2025-09-01",
+      "sentMonth": "2025-09",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 158675,
+        "openRate": 0.4179,
+        "clickRate": 0.027,
+        "opens": 66305,
+        "clicks": 4277,
+        "revenue": 23766.2,
+        "revenuePerRecipient": 0.1498,
+        "unsubscribes": 344,
+        "spamComplaints": 61
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000016",
+      "name": "[08-30-2025] Labor Day lead-in",
+      "subject": "One more long weekend",
+      "previewText": "Labor Day stock-up starts now.",
+      "sentAt": "2025-08-30T09:32:00-07:00",
+      "sentDate": "2025-08-30",
+      "sentMonth": "2025-08",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 155240,
+        "openRate": 0.4112,
+        "clickRate": 0.0212,
+        "opens": 63828,
+        "clicks": 3294,
+        "revenue": 17432.69,
+        "revenuePerRecipient": 0.1123,
+        "unsubscribes": 380,
+        "spamComplaints": 43
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000015",
+      "name": "[08-27-2025] Peaches & Cream",
+      "subject": "Peaches & Cream: late-summer magic",
+      "previewText": "Tastes like the last week of August.",
+      "sentAt": "2025-08-27T09:32:00-07:00",
+      "sentDate": "2025-08-27",
+      "sentMonth": "2025-08",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 156020,
+        "openRate": 0.5861,
+        "clickRate": 0.0221,
+        "opens": 91440,
+        "clicks": 3454,
+        "revenue": 21997.89,
+        "revenuePerRecipient": 0.141,
+        "unsubscribes": 271,
+        "spamComplaints": 40
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000014",
+      "name": "[08-20-2025] The fam UGC",
+      "subject": "See how the fam sips",
+      "previewText": "Your posts, our favorite kind of proof.",
+      "sentAt": "2025-08-20T09:32:00-07:00",
+      "sentDate": "2025-08-20",
+      "sentMonth": "2025-08",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 65187,
+        "openRate": 0.635,
+        "clickRate": 0.0137,
+        "opens": 41397,
+        "clicks": 890,
+        "revenue": 1222.54,
+        "revenuePerRecipient": 0.0188,
+        "unsubscribes": 104,
+        "spamComplaints": 13
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000013",
+      "name": "[08-13-2025] Back-to-school",
+      "subject": "Back-to-school, sorted",
+      "previewText": "Stock the pantry \u2014 Variety Pack 15% off.",
+      "sentAt": "2025-08-13T09:32:00-07:00",
+      "sentDate": "2025-08-13",
+      "sentMonth": "2025-08",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 154668,
+        "openRate": 0.4219,
+        "clickRate": 0.028,
+        "opens": 65259,
+        "clicks": 4326,
+        "revenue": 19579.01,
+        "revenuePerRecipient": 0.1266,
+        "unsubscribes": 225,
+        "spamComplaints": 36
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000012",
+      "name": "[08-06-2025] Afternoon swap",
+      "subject": "Beat the 3pm slump (deliciously)",
+      "previewText": "Citrus Rush and Orange Squeeze, desk-drawer approved.",
+      "sentAt": "2025-08-06T09:32:00-07:00",
+      "sentDate": "2025-08-06",
+      "sentMonth": "2025-08",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 85145,
+        "openRate": 0.4118,
+        "clickRate": 0.007,
+        "opens": 35061,
+        "clicks": 594,
+        "revenue": 1171.43,
+        "revenuePerRecipient": 0.0138,
+        "unsubscribes": 108,
+        "spamComplaints": 24
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000011",
+      "name": "[07-30-2025] Mid-summer sale",
+      "subject": "Mix, match, save",
+      "previewText": "Build your variety pack, 15% off.",
+      "sentAt": "2025-07-30T09:32:00-07:00",
+      "sentDate": "2025-07-30",
+      "sentMonth": "2025-07",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 150474,
+        "openRate": 0.4943,
+        "clickRate": 0.0265,
+        "opens": 74378,
+        "clicks": 3990,
+        "revenue": 18546.72,
+        "revenuePerRecipient": 0.1233,
+        "unsubscribes": 282,
+        "spamComplaints": 71
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000010",
+      "name": "[07-24-2025] SpongeBob collab",
+      "subject": "Pineapple Paradise has arrived",
+      "previewText": "The SpongeBob collab is here \u2014 limited run.",
+      "sentAt": "2025-07-24T09:32:00-07:00",
+      "sentDate": "2025-07-24",
+      "sentMonth": "2025-07",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 151566,
+        "openRate": 0.5843,
+        "clickRate": 0.0313,
+        "opens": 88558,
+        "clicks": 4746,
+        "revenue": 21327.92,
+        "revenuePerRecipient": 0.1407,
+        "unsubscribes": 230,
+        "spamComplaints": 38
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000009",
+      "name": "[07-17-2025] Fiber explainer",
+      "subject": "What 9g of fiber actually means",
+      "previewText": "The short version, no science class required.",
+      "sentAt": "2025-07-17T09:32:00-07:00",
+      "sentDate": "2025-07-17",
+      "sentMonth": "2025-07",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 82710,
+        "openRate": 0.2729,
+        "clickRate": 0.0034,
+        "opens": 22573,
+        "clicks": 279,
+        "revenue": 353.43,
+        "revenuePerRecipient": 0.0043,
+        "unsubscribes": 206,
+        "spamComplaints": 39
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000008",
+      "name": "[07-10-2025] Soda floats",
+      "subject": "Make the float of the summer",
+      "previewText": "Cream Soda + a scoop of vanilla = childhood, upgraded.",
+      "sentAt": "2025-07-10T09:32:00-07:00",
+      "sentDate": "2025-07-10",
+      "sentMonth": "2025-07",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 63348,
+        "openRate": 0.5844,
+        "clickRate": 0.0116,
+        "opens": 37022,
+        "clicks": 736,
+        "revenue": 1328.62,
+        "revenuePerRecipient": 0.021,
+        "unsubscribes": 84,
+        "spamComplaints": 14
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000007",
+      "name": "[07-03-2025] Long-weekend cutoff",
+      "subject": "Last call before the long weekend",
+      "previewText": "Order by 2pm PT for delivery before the 4th.",
+      "sentAt": "2025-07-03T09:32:00-07:00",
+      "sentDate": "2025-07-03",
+      "sentMonth": "2025-07",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 150513,
+        "openRate": 0.4289,
+        "clickRate": 0.017,
+        "opens": 64561,
+        "clicks": 2552,
+        "revenue": 10058.5,
+        "revenuePerRecipient": 0.0668,
+        "unsubscribes": 261,
+        "spamComplaints": 59
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000006",
+      "name": "[07-01-2025] 4th of July stock-up",
+      "subject": "Stock the cooler before the 4th",
+      "previewText": "Classic Soda Variety Pack \u2014 order by Wed.",
+      "sentAt": "2025-07-01T09:32:00-07:00",
+      "sentDate": "2025-07-01",
+      "sentMonth": "2025-07",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 151261,
+        "openRate": 0.4829,
+        "clickRate": 0.0234,
+        "opens": 73050,
+        "clicks": 3543,
+        "revenue": 20833.62,
+        "revenuePerRecipient": 0.1377,
+        "unsubscribes": 340,
+        "spamComplaints": 32
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000005",
+      "name": "[06-29-2025] Subscribe & save",
+      "subject": "Never run out all summer",
+      "previewText": "Lock in your flavors, save 15%, skip anytime.",
+      "sentAt": "2025-06-29T09:32:00-07:00",
+      "sentDate": "2025-06-29",
+      "sentMonth": "2025-06",
+      "audiences": {
+        "included": [
+          "Subscription Members"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 16297,
+        "openRate": 0.5004,
+        "clickRate": 0.0295,
+        "opens": 8155,
+        "clicks": 481,
+        "revenue": 2653.71,
+        "revenuePerRecipient": 0.1628,
+        "unsubscribes": 42,
+        "spamComplaints": 5
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000004",
+      "name": "[06-24-2025] Mocktail recipes",
+      "subject": "3 mocktails, zero regret",
+      "previewText": "Ginger Lemon + Lemon Lime make the easiest summer spritz.",
+      "sentAt": "2025-06-24T09:32:00-07:00",
+      "sentDate": "2025-06-24",
+      "sentMonth": "2025-06",
+      "audiences": {
+        "included": [
+          "Engaged 90 Day"
+        ],
+        "excluded": []
+      },
+      "performance": {
+        "delivered": 62084,
+        "openRate": 0.5808,
+        "clickRate": 0.0111,
+        "opens": 36060,
+        "clicks": 689,
+        "revenue": 1727.16,
+        "revenuePerRecipient": 0.0278,
+        "unsubscribes": 54,
+        "spamComplaints": 7
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000003",
+      "name": "[06-19-2025] Watermelon Lime spotlight",
+      "subject": "Watermelon Lime is back for summer",
+      "previewText": "The one you kept asking for. Ice it down.",
+      "sentAt": "2025-06-19T09:32:00-07:00",
+      "sentDate": "2025-06-19",
+      "sentMonth": "2025-06",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 147712,
+        "openRate": 0.5545,
+        "clickRate": 0.0246,
+        "opens": 81905,
+        "clicks": 3640,
+        "revenue": 22664.27,
+        "revenuePerRecipient": 0.1534,
+        "unsubscribes": 178,
+        "spamComplaints": 53
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000002",
+      "name": "[06-12-2025] Father's Day",
+      "subject": "Dad's new favorite (no, really)",
+      "previewText": "Classic Soda Variety Pack, 15% off through Sunday.",
+      "sentAt": "2025-06-12T09:32:00-07:00",
+      "sentDate": "2025-06-12",
+      "sentMonth": "2025-06",
+      "audiences": {
+        "included": [
+          "All Subscribers"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 146445,
+        "openRate": 0.4422,
+        "clickRate": 0.0164,
+        "opens": 64757,
+        "clicks": 2395,
+        "revenue": 10247.41,
+        "revenuePerRecipient": 0.07,
+        "unsubscribes": 210,
+        "spamComplaints": 38
+      }
+    },
+    {
+      "id": "01DEMOOLIPOPCAMPAIGN000001",
+      "name": "[06-05-2025] Summer lineup",
+      "subject": "Your summer just got bubbly",
+      "previewText": "Tropical Punch, Watermelon Lime, Citrus Rush \u2014 pick your pour.",
+      "sentAt": "2025-06-05T09:32:00-07:00",
+      "sentDate": "2025-06-05",
+      "sentMonth": "2025-06",
+      "audiences": {
+        "included": [
+          "Non-Buyers (Prospects)"
+        ],
+        "excluded": [
+          "Unengaged 120+ Day"
+        ]
+      },
+      "performance": {
+        "delivered": 81228,
+        "openRate": 0.383,
+        "clickRate": 0.0071,
+        "opens": 31110,
+        "clicks": 580,
+        "revenue": 976.75,
+        "revenuePerRecipient": 0.012,
+        "unsubscribes": 109,
+        "spamComplaints": 23
+      }
+    }
+  ]
+}

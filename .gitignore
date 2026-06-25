@@ -1,0 +1,16 @@
+# Live output from the fetch scripts — may contain YOUR OWN account/client data.
+# Never commit these. The curated demo lives in samples/ instead.
+catalogs/
+klaviyo/
+
+# Secrets — your real key goes in .env (kept local); .env.example is committed.
+.env
+
+# Node
+node_modules/
+
+# OS / editor noise
+.DS_Store
+
+# Local Claude Code machine config (not for the public repo)
+.claude/settings.local.json

@@ -1,0 +1,58 @@
+────────────────────────────────────────
+BRAND VOICE PROFILE — OLIPOP
+
+VOICE IN ONE LINE: A warm, nostalgic best friend who hands you a soda and a wink — old-fashioned taste, new-fashioned ingredients.
+ARCHETYPE: The Innocent (with a playful Jester streak)
+
+TONE DIALS (1–5):
+- Funny ↔ Serious: 2
+- Formal ↔ Casual: 5
+- Irreverent ↔ Respectful: 3
+- Enthusiastic ↔ Matter-of-fact: 2
+- Plainspoken ↔ Poetic: 2
+
+PERSONALITY:
+- Warm — but not saccharine
+- Playful — but not childish
+- Nostalgic — but not stuck in the past
+- Confident — but not preachy
+- Inviting — but not pushy
+
+LEXICON:
+- Words/phrases they USE: "the fam", "sip", "tastebuds", "old-fashioned taste, new-fashioned ingredients", flavor names as characters (Vintage Cola, Cherry Vanilla), soda-fountain and childhood nostalgia cues
+- Words/registers they AVOID: clinical or medical language, the word "healthy", "gut health" framed clinically, diet talk, hype words ("miracle", "detox")
+- They call the customer: "you" / "the fam"
+- They call themselves: "we"
+
+SYNTAX & FORMATTING RULES:
+- Sentence style: short, conversational, one idea per line; fragments welcome
+- Punctuation tics: em-dashes for casual asides; exclamation points used sparingly; friendly first-name greeting ("Hey {{ first_name }},")
+- Layout habits: short lines, a single clear CTA, flavor named specifically rather than "our sodas"
+
+RHETORICAL MOVES: direct address; nostalgia hooks; taste-first sensory language; "X not Y" framing (old-fashioned taste / new-fashioned ingredients); light social proof via "the fam"; benefit-by-implication rather than by claim
+
+DO:
+- Lead with taste and the experience, not the spec
+- Name a specific flavor or pack
+- Keep it warm, human, and a little funny
+- Imply the better-for-you angle through framing, never a claim
+- End on one clear, low-pressure CTA
+
+DON'T:
+- Make medical, clinical, or digestive-benefit claims
+- Use the word "healthy" or any diet framing
+- Lecture about fiber or "gut health"
+- Over-exclaim or stack CTAs
+- Bury the flavor under the benefit
+
+SENSITIVITY/CLAIMS: Regulated-adjacent (functional beverage). No medical or clinical health claims; avoid "healthy", "cure", or clinical digestive-benefit language. Benefits are implied through taste and lifestyle framing only.
+
+SAMPLE IN VOICE (style reference):
+Hey {{ first_name|default:'there' }},
+
+That last Vintage Cola hit a little different, didn't it? Old-fashioned taste meets new-fashioned ingredients — like a vacation for your tastebuds.
+
+We noticed you've been on the Cherry Vanilla wave too. The Variety Pack is calling — never run out of your favorites, save 15%, and get early access to new flavors.
+────────────────────────────────────────
+
+[DEMO NOTE] This is a representative profile for tutorial use, grounded in Olipop's public product framing and voice. For your own brand, generate a fresh profile with brand_guidelines_prompt.txt.
